@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eddie Fitzherbert — Hoodie Lava</title>
+<meta name="description" content="He gave you his hoodie. OMG when do you give it back? Hoodie Lava, What Could Have Been, Exit 143, and The Last Romantics.">
+<meta name="theme-color" content="#120b04">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120b04;--ink:#f3e2bb;--dim:#c9a86a;--gold:#f0a51e;--honey:#ffc93c;--blood:#a8321f;--panel:#1e1307;--line:#5a3d14}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:Cinzel,serif;letter-spacing:.04em}
+section{position:relative;padding:64px 20px;max-width:1100px;margin:auto}
+#hoodie{padding-top:38px}
+#hoodie h1{font-size:clamp(40px,9vw,72px);text-align:center;margin:10px 0 14px;color:var(--honey);text-shadow:0 2px 24px #f0a51e55}
+.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.35em;font-size:13px;font-family:Cinzel,serif;text-align:center}
+h2{font-size:clamp(30px,6vw,52px);text-align:center;margin:10px 0 14px;color:var(--honey);text-shadow:0 2px 24px #f0a51e55}
+.lede{text-align:center;max-width:680px;margin:0 auto 30px;color:var(--dim);font-size:21px}
+.btn{display:inline-block;min-height:52px;padding:14px 30px;border:2px solid var(--gold);border-radius:4px;background:linear-gradient(180deg,#7a4d08,#4d2f04);color:#ffe9b0;font-family:Cinzel,serif;font-weight:700;letter-spacing:.08em;text-decoration:none;cursor:pointer;font-size:16px}
+.btn:active{transform:translateY(2px)}.btn.ghost{background:transparent;color:var(--gold)}
+.bookwrap{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center;max-width:900px;margin:auto}
+.book{aspect-ratio:5/8;background:linear-gradient(160deg,#10294d,#081a33);border:1px solid #2c4a73;border-radius:3px 10px 10px 3px;box-shadow:18px 24px 50px #000c,inset 4px 0 10px #0009;padding:30px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;transform:rotate(-2deg)}
+.clocks{position:relative;width:150px;height:120px;margin-bottom:16px}
+.clock{position:absolute;border:2px solid #c9a227;border-radius:50%}
+.clock::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:38%;background:#c9a227;transform-origin:top;transform:rotate(210deg)}
+.clock::before{content:"";position:absolute;left:50%;top:50%;width:2px;height:28%;background:#c9a227;transform-origin:top;transform:rotate(40deg)}
+.book h3,.book .bookTitle{color:#f3e2bb;font-family:Cinzel,serif;letter-spacing:.04em;font-size:27px;line-height:1.15}
+.book .ed{color:#c9a227;font-style:italic;margin:8px 0 auto}
+.book .auth{color:#d9c48a;font-family:Cinzel,serif;letter-spacing:.15em;margin-left:.15em;font-size:13px;white-space:nowrap}
+.specs{color:var(--dim);margin:14px 0}
+.bookQuote{font-style:italic;font-size:clamp(23px,3.4vw,29px);line-height:1.45;color:var(--ink);max-width:560px}
+.bookQuote::before{content:"";display:block;width:52px;height:1px;margin-bottom:16px;background:linear-gradient(90deg,#c9a227,transparent)}
+.bookQuote .ss{color:var(--honey)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:#1a0f03}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero .veil{position:absolute;inset:0;background:radial-gradient(ellipse 46% 58% at 79% 64%,#ffc93c2e,transparent 68%),radial-gradient(ellipse 120% 90% at 50% 42%,transparent 46%,#120b0473 88%,#120b04b8 100%),linear-gradient(180deg,#120b04a6,transparent 30%,transparent 66%,#120b04d9 100%)}
+#swarm{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9svh;background:linear-gradient(180deg,transparent,var(--bg) 94%);z-index:3;pointer-events:none}
+.hero .inner{position:relative;width:100%;max-width:1280px;display:flex;justify-content:flex-end;padding:196px clamp(20px,6vw,84px) calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.heroStage{--bw:min(330px,36vw,46svh);display:flex;flex-direction:column;align-items:center;width:var(--bw)}
+.skyQuote{position:absolute;z-index:2;top:34px;right:clamp(20px,6vw,84px);max-width:min(410px,42vw);padding:14px 6px 16px 26px;text-align:right;font-style:italic;font-size:clamp(19px,2.2vw,25px);line-height:1.45;color:#f7e7bd;text-shadow:0 2px 14px #000,0 0 30px #000;background:radial-gradient(ellipse 105% 115% at 82% 42%,rgba(18,11,4,.78),transparent 72%)}
+.skyQuote::before{content:"";display:block;width:64px;height:1px;margin:0 0 14px auto;background:linear-gradient(90deg,transparent,#c9a227)}
+.skyQuote .nb{color:var(--honey)}
+.loveQuote{position:relative;z-index:4;margin-top:16px;padding:16px 12px 4px;text-align:center;font-style:italic;font-size:18px;line-height:1.5;color:#f3e2bb;text-shadow:0 2px 14px #000;background:radial-gradient(ellipse 90% 100% at 50% 50%,rgba(18,11,4,.72),transparent 78%)}
+.loveQuote::before{content:"";display:block;width:48px;height:1px;margin:0 auto 13px;background:linear-gradient(90deg,transparent,#c9a227,transparent)}
+.loveQuote .bb{color:var(--honey)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.heroBook{position:relative;z-index:1;display:block;width:100%;text-decoration:none;perspective:950px;container-type:inline-size}
+.heroBook::before{content:"";position:absolute;inset:-13% -38% -6%;background:radial-gradient(ellipse at 50% 46%,#ffc93c40,transparent 64%);pointer-events:none}
+.heroBook::after{content:"";position:absolute;left:2%;right:-8%;bottom:-20px;height:34px;background:radial-gradient(ellipse at 50% 50%,#000e,transparent 68%);pointer-events:none}
+.hero .book{position:relative;width:100%;max-width:none;margin:0;padding:13% 8% 9%;background:radial-gradient(ellipse 90% 46% at 50% 0%,#2c4a7366,transparent 70%),linear-gradient(158deg,#16325c,#0a1e3a 52%,#061426);border:1px solid rgba(201,162,39,.5);border-radius:4px 11px 11px 4px;box-shadow:26px 34px 70px #000e,inset 5px 0 12px #000a,inset -2px 0 6px #ffffff14,0 0 64px #f0a51e30;transform:rotateY(-13deg) rotateX(1.5deg) rotate(-1deg);transform-origin:50% 90%;transition:transform .5s ease}
+.hero .book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:15px;border-radius:4px 0 0 4px;background:linear-gradient(90deg,#030b18,#12294a 55%,#c9a22755 92%,transparent)}
+.hero .book::after{content:"";position:absolute;right:-8px;top:7px;bottom:7px;width:8px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(180deg,#e6d3a3 0 2px,#b3986a 2px 3px);box-shadow:4px 6px 14px #000a}
+.heroBook:hover .book,.heroBook:focus-visible .book{transform:rotateY(-7deg) rotateX(0deg) rotate(-.4deg) translateY(-6px)}
+.hero .frame{position:absolute;inset:11px;border:1px solid rgba(201,162,39,.55);outline:1px solid rgba(201,162,39,.2);outline-offset:4px;border-radius:2px 7px 7px 2px;pointer-events:none}
+.hero .combFoil{position:absolute;inset:11px;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cg fill='none' stroke='%23c9a227' stroke-opacity='.16'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17Z'/%3E%3Cpath d='M28 62l26 15v20M28 62 2 77v20'/%3E%3C/g%3E%3C/svg%3E");background-size:52px 90px;-webkit-mask-image:radial-gradient(ellipse 95% 62% at 50% 78%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse 95% 62% at 50% 78%,#000 30%,transparent 78%)}
+.hero .clocks{transform:scale(.76);margin:2% 0 -4%}
+.hero .book .bookTitle{width:100%;text-align:center;line-height:1.14;white-space:nowrap;background:linear-gradient(180deg,#fff3cf,#ffd75e 48%,#c9821e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .bookTitle span{display:block}
+.hero .bookTitle .t1{font-size:calc(var(--bw)*.06);font-size:6cqi;letter-spacing:.3em;margin-left:.3em}
+.hero .bookTitle .t2{font-size:calc(var(--bw)*.094);font-size:9.4cqi;letter-spacing:.03em;margin-left:.03em}
+.hero .rule{display:flex;align-items:center;gap:10px;width:74%;margin:5% auto 2%}
+.hero .rule i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c9a227)}
+.hero .rule i:last-child{background:linear-gradient(90deg,#c9a227,transparent)}
+.hero .rule b{width:9px;height:9px;transform:rotate(45deg);border:1.5px solid #c9a227;background:#0a1e3a}
+.hero .book .ed{width:100%;text-align:center;font-size:calc(var(--bw)*.058);font-size:5.8cqi;white-space:nowrap;color:#e8c877;margin:0 0 auto}
+.hero .book .auth{width:100%;text-align:center;font-size:calc(var(--bw)*.052);font-size:5.2cqi;letter-spacing:.22em;margin-left:.22em;white-space:nowrap;line-height:1.9;color:#e9d9ae}
+.hero .book .auth span{display:block}
+.parapet{position:absolute;left:0;right:0;bottom:0;height:14svh;z-index:2;pointer-events:none;overflow:hidden}
+.parapet img{width:100%;height:100%;object-fit:cover;object-position:14% 100%;transform:scale(2.6);transform-origin:18% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 58%,#000 94%);mask-image:linear-gradient(180deg,transparent 58%,#000 94%);filter:brightness(.78) saturate(1.18)}
+.hero .booklink{position:relative;z-index:4;margin-top:15px;text-align:center}
+.hero .quietlink{display:inline-block;padding:6px 16px;border-radius:999px;background:rgba(18,11,4,.66);color:#ffe9b0;font-size:19px}
+.quietlink{color:var(--dim);font-style:italic;font-size:17px;text-decoration:underline;text-decoration-color:rgba(240,165,30,.55);text-underline-offset:5px;text-shadow:0 2px 12px #000}
+.quietlink:hover{color:var(--honey)}
+.quietlink.big{font-size:20px}
+.tapes{max-width:860px;margin:auto}
+.tape{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tape-covers{display:grid;grid-template-columns:1fr 1fr}
+.tape-covers a{display:block}
+.tape-covers img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.tape .body{padding:18px 20px 22px;text-align:center}
+.tape h3{color:var(--honey);font-size:24px}
+.tape .meta{color:var(--dim);font-size:16px;margin-bottom:12px}
+.anthem{max-width:920px;margin:auto;border:2px solid var(--gold);border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% -10%,#7a4d0833,transparent 60%),linear-gradient(180deg,#241503,#120b04);box-shadow:0 24px 70px #000a,0 0 60px #f0a51e22}
+#combViz{display:block;width:100%;height:min(46svh,380px)}
+.anthem .body{padding:8px 26px 28px;text-align:center}
+.anthem h3{font-size:clamp(28px,6vw,46px);color:#ffd75e;text-shadow:0 3px 0 #6b3d00,0 8px 34px #000}
+.anthem .lyric{font-style:italic;color:var(--dim);font-size:20px;max-width:620px;margin:8px auto 20px}
+.controls{display:flex;align-items:center;gap:16px;max-width:680px;margin:auto}
+#playBtn{flex:none;width:76px;height:76px;border-radius:50%;border:3px solid var(--honey);background:radial-gradient(circle at 38% 32%,#ffd75e,#b96a00 72%);color:#3a1e00;font-size:30px;cursor:pointer;box-shadow:0 8px 30px #f0a51e55}
+#playBtn:active{transform:translateY(2px)}
+.seekwrap{flex:1;min-width:0}
+#seek{width:100%;height:34px;accent-color:var(--gold);cursor:pointer}
+.times{display:flex;justify-content:space-between;font-family:Cinzel,serif;font-size:14px;color:var(--dim);letter-spacing:.1em}
+.anthem .note{margin-top:14px;color:var(--dim);font-size:16px}
+.lava{max-width:920px;margin:auto;border:2px solid #7a2c10;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 115%,#a8321f44,transparent 55%),linear-gradient(180deg,#241503,#160a02);box-shadow:0 24px 70px #000a}
+.lava .stage{display:grid;grid-template-columns:300px 1fr;gap:8px;align-items:center;padding:26px 28px 6px}
+.hoodiewrap{position:relative;text-align:center}
+#hoodieSvg{width:min(260px,72vw);height:auto;filter:drop-shadow(0 18px 34px #000c)}
+#hoodieBody{transition:fill .4s}
+.lavaCracks{opacity:0;transition:opacity .4s}
+.steam{position:absolute;left:50%;top:2px;width:8px;height:44px;border-radius:50%;background:linear-gradient(180deg,transparent,#ffe9b099,transparent);opacity:0;filter:blur(3px)}
+.lava.hot .steam{opacity:.85;animation:steamUp 1.5s ease-in-out infinite}
+.lava.hot .steam.s2{margin-left:-44px;animation-delay:.5s}.lava.hot .steam.s3{margin-left:38px;animation-delay:1s}
+@keyframes steamUp{0%{transform:translateY(14px) scaleY(.6)}55%{transform:translateY(-8px) scaleY(1.15)}100%{transform:translateY(-22px) scaleY(.7);opacity:0}}
+.lava .readout{text-align:left;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.lava .daycount{font-family:Cinzel,serif;font-size:clamp(38px,8vw,58px);font-weight:900;color:#ffd75e;line-height:1.05;text-shadow:0 3px 0 #6b3d00,0 8px 30px #000}
+.lava .daycount small{font-size:15px;line-height:1.5;letter-spacing:.14em;color:var(--dim);display:block;margin-top:8px}
+#lavaStatus{font-style:italic;font-size:21px;line-height:1.45;color:#ffe9b0;min-height:62px;margin:0}
+#comfortScore,#colonyState{color:var(--dim);font-family:Cinzel,serif;letter-spacing:.14em;font-size:14px;line-height:1.5}
+#colonyState{color:#ff9d85}
+.lava .meterwrap{padding:14px 28px 4px}
+.zones{position:relative;height:44px;border-radius:9px;overflow:hidden;border:1px solid #7a2c10;display:flex;font-family:Cinzel,serif;font-size:12px;letter-spacing:.1em;font-weight:700}
+.zones div{display:flex;align-items:center;justify-content:center;text-align:center;padding:2px 4px;color:#160a02}
+.zoneAvoid{width:34%;background:linear-gradient(180deg,#9db8c9,#6d8aa0)}
+.zoneSweet{width:40%;background:linear-gradient(180deg,#ffd75e,#f0a51e)}
+.zoneTheft{width:26%;background:linear-gradient(180deg,#ff7a3c,#a8321f);color:#ffe9d9!important}
+#lavaNeedle{position:absolute;top:-2px;bottom:-2px;left:0;width:5px;margin-left:-2px;background:#fff3cf;box-shadow:0 0 0 2px #160a02,0 0 16px #ffc93c;z-index:2}
+.zonelabels{display:flex;justify-content:space-between;color:var(--dim);font-size:14px;font-style:italic;padding:6px 2px 0}
+.lava .actions{display:flex;gap:12px;flex-wrap:wrap;padding:16px 28px 8px}
+.lava .actions .btn{flex:1;min-width:170px;text-align:center}
+#returnBtn{background:linear-gradient(180deg,#c94f30,#7a1d0c);border-color:#ff9d85;color:#ffe9d9}
+#returnBtn:disabled{opacity:.38;cursor:default;transform:none}
+#momentSlot{padding:4px 28px 10px;min-height:66px}
+#momentBtn{width:100%;text-align:left;background:#2e1c07;border:1px dashed var(--gold);border-radius:10px;color:#ffe9b0;padding:12px 16px;font-family:"EB Garamond",Georgia,serif;font-size:19px;font-style:italic;cursor:pointer;animation:momentIn .35s ease}
+#momentBtn b{color:var(--honey);font-family:Cinzel,serif;font-style:normal;font-size:13px;letter-spacing:.18em;display:block}
+@keyframes momentIn{from{opacity:0;transform:translateY(8px)}}
+#lavaOutcome{padding:0 28px 26px}
+#lavaOutcome:empty{padding-bottom:14px}
+.verdict{border-radius:12px;padding:20px 22px;border:2px solid var(--gold);background:#1e1307}
+.verdict h3{font-size:clamp(28px,6vw,42px);color:#ffd75e}
+.verdict.bad{border-color:#a8321f}.verdict.bad h3{color:#ff9d85}
+.verdict.cool{border-color:#6d8aa0}.verdict.cool h3{color:#bcd6e6}
+.verdict p{font-size:20px;margin:8px 0}
+.verdict .tally{color:var(--dim);font-family:Cinzel,serif;font-size:14px;letter-spacing:.14em}
+.verdict .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+#spamLayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:55;display:none}
+#spamLayer.on{display:block}
+.lava.blind .meterwrap{display:none}
+.lava.blind .actions,.lava.blind #momentSlot{position:relative;z-index:60}
+#hoodieSvg{transition:width .5s ease}
+.lava.blind #hoodieSvg{width:min(150px,40vw)}
+.spam-msg{position:absolute;font-family:Cinzel,serif;font-weight:900;line-height:.95;white-space:nowrap;text-shadow:2px 2px 0 #000,-1px -1px 0 #000,0 0 14px #0009;animation:spamJitter .3s ease-in-out infinite alternate;will-change:transform,opacity}
+.spam-msg.pill{padding:2px 12px 5px;border-radius:999px;text-shadow:none;box-shadow:3px 3px 0 #000}
+.spam-emoji{position:absolute;line-height:1;animation:emojiBounce .45s ease-in-out infinite alternate;will-change:transform,opacity;filter:drop-shadow(2px 3px 0 #000a)}
+@keyframes spamJitter{from{transform:translate(-50%,-50%) rotate(calc(var(--r) - 3deg)) scale(.94)}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(calc(var(--r) + 3deg)) scale(1.07)}}
+@keyframes emojiBounce{from{transform:translate(calc(-50% - 42px),-50%) rotate(calc(var(--r) - 20deg)) scale(.88)}to{transform:translate(calc(-50% + 42px),calc(-50% - 16px)) rotate(calc(var(--r) + 20deg)) scale(1.14)}}
+.qmarks{display:inline-block;font-weight:900;line-height:.8;vertical-align:-.08em}
+.qmarks.menace{animation:qShake .3s ease infinite}
+@keyframes qShake{25%{transform:translateY(-2px) rotate(-7deg) scale(1.08)}75%{transform:translateY(2px) rotate(7deg) scale(.96)}}
+.lava.revealed #lavaNeedle{transition:left .8s cubic-bezier(.2,1.4,.4,1)}
+
+/* Colony collapse — cinematic sequence, whole screen, triggered only by a
+   too-early (avoidant) or too-late (theft) return. No spam: staged action,
+   bees falling, honey spilling, darkness closing, then one-screen verdict. */
+#collapseLayer{position:fixed;inset:0;z-index:90;display:none;overflow:hidden;background:#000;color:#f3e2bb}
+#collapseLayer.on{display:block}
+#collapseLayer.shake{animation:collapseShake .5s ease}
+@keyframes collapseShake{0%,100%{transform:translate(0,0)}18%{transform:translate(-7px,3px)}36%{transform:translate(6px,-4px)}54%{transform:translate(-4px,-2px)}72%{transform:translate(3px,2px)}}
+#collapseCanvas{position:absolute;inset:0;width:100%;height:100%}
+.collapseDark{position:absolute;inset:0;pointer-events:none;opacity:0}
+#collapseLayer.avoidant .collapseDark{background:radial-gradient(ellipse 58% 48% at 50% 42%,transparent 30%,rgba(4,10,18,.88) 78%,#01040a 100%),linear-gradient(180deg,rgba(90,130,165,.20),transparent 42%,rgba(2,6,12,.72));animation:darkClose 4.4s ease forwards}
+#collapseLayer.theft .collapseDark{background:radial-gradient(ellipse 58% 48% at 50% 42%,transparent 26%,rgba(24,4,0,.9) 78%,#070100 100%),linear-gradient(180deg,rgba(168,50,31,.24),transparent 44%,rgba(10,2,0,.78));animation:darkClose 4.4s ease forwards}
+@keyframes darkClose{0%{opacity:0}22%{opacity:.5}62%{opacity:.82}100%{opacity:.92}}
+.collapseSpill{position:absolute;left:-6%;right:-6%;bottom:0;height:52vh;pointer-events:none;transform:translateY(72%);border-radius:46% 54% 0 0/15% 19% 0 0}
+#collapseLayer.theft .collapseSpill{background:radial-gradient(ellipse 42% 30% at 24% 12%,#ffe9a8cc,transparent 62%),radial-gradient(ellipse 36% 26% at 76% 8%,#ffc93c99,transparent 60%),linear-gradient(180deg,#ffb62e,#d97a06 34%,#8a4303 78%,#4d2402);box-shadow:0 -18px 70px #f0a51e66,inset 0 14px 28px #fff3cf88;animation:spillRiseTheft 4.4s cubic-bezier(.25,.7,.3,1) forwards}
+#collapseLayer.avoidant .collapseSpill{background:repeating-linear-gradient(112deg,transparent 0 46px,rgba(30,48,66,.55) 46px 48px,transparent 48px 104px),repeating-linear-gradient(24deg,transparent 0 64px,rgba(30,48,66,.45) 64px 66px,transparent 66px 138px),linear-gradient(180deg,#e9dcb4,#c9bd97 26%,#93a9b5 68%,#43596a);box-shadow:0 -14px 54px rgba(160,190,215,.35),inset 0 12px 24px #ffffffaa;animation:spillRiseAvoid 4.4s cubic-bezier(.25,.7,.3,1) forwards}
+@keyframes spillRiseTheft{0%{transform:translateY(104%)}34%{transform:translateY(38%)}72%{transform:translateY(18%)}100%{transform:translateY(12%)}}
+@keyframes spillRiseAvoid{0%{transform:translateY(104%)}40%{transform:translateY(52%)}100%{transform:translateY(20%)}}
+.collapseDrips{position:absolute;inset:0;pointer-events:none;opacity:0}
+#collapseLayer.theft .collapseDrips{opacity:1;background:radial-gradient(ellipse 22px 150px at 8% -4%,#f0a51ecc,transparent 70%),radial-gradient(ellipse 16px 210px at 91% -6%,#ffc93cbb,transparent 70%),radial-gradient(ellipse 12px 110px at 68% -4%,#d97a06aa,transparent 70%);animation:dripsDown 4.4s ease forwards}
+@keyframes dripsDown{from{transform:translateY(-16%)}to{transform:translateY(9%)}}
+#collapseCaption{position:absolute;left:20px;right:20px;top:11svh;text-align:center;pointer-events:none;text-shadow:0 3px 26px #000,0 0 44px #000}
+#collapseCaption .capMain{display:block;font-family:Cinzel,serif;font-weight:900;font-size:clamp(38px,10vw,84px);letter-spacing:.06em;line-height:1.05}
+#collapseCaption .capSub{display:block;margin-top:12px;font-style:italic;font-size:clamp(19px,4.6vw,27px);line-height:1.35;color:#e8d9b4}
+#collapseLayer.avoidant #collapseCaption .capMain{color:#cfe2ef}
+#collapseLayer.theft #collapseCaption .capMain{color:#ffb62e}
+#collapseCaption.swap{animation:capIn .55s ease}
+@keyframes capIn{from{opacity:0;transform:translateY(14px);filter:blur(5px)}}
+#collapseSkip{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;z-index:4;min-height:44px;padding:9px 18px;border:1px solid #8a6a34;border-radius:999px;background:rgba(10,6,2,.72);color:#e3c98a;font-family:Cinzel,serif;font-size:13px;letter-spacing:.14em;cursor:pointer}
+#collapseSkip:hover,#collapseSkip:focus-visible{color:#ffd75e;outline:1px solid var(--gold);outline-offset:2px}
+#collapseVerdict{position:absolute;left:50%;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,26px);width:min(calc(100vw - 32px),560px);max-height:calc(100svh - 40px);overflow:hidden;padding:20px 22px 18px;border-radius:14px;text-align:center;opacity:0;visibility:hidden;transition:opacity .6s ease,transform .6s ease,visibility .6s;z-index:5}
+#collapseLayer.avoidant #collapseVerdict{background:linear-gradient(180deg,rgba(16,30,44,.94),rgba(6,12,20,.96));border:2px solid #6d8aa0;box-shadow:0 24px 70px #000,0 0 54px rgba(109,138,160,.35)}
+#collapseLayer.theft #collapseVerdict{background:linear-gradient(180deg,rgba(46,16,4,.94),rgba(18,5,1,.96));border:2px solid #a8321f;box-shadow:0 24px 70px #000,0 0 54px rgba(168,50,31,.45)}
+#collapseLayer.verdictIn #collapseVerdict{opacity:1;visibility:visible;transform:translate(-50%,0)}
+#collapseLayer.verdictIn #collapseCaption{opacity:.6;transition:opacity .8s ease}
+#collapseLayer.verdictIn #collapseSkip{display:none}
+#collapseVerdict h3{font-size:clamp(30px,8vw,46px);line-height:1.1}
+#collapseLayer.avoidant #collapseVerdict h3{color:#bcd6e6}
+#collapseLayer.theft #collapseVerdict h3{color:#ff9d85}
+#collapseVerdict .collapseCopy{font-size:19px;line-height:1.45;margin:8px 0 4px}
+#collapseVerdict .collapseTally{color:var(--dim);font-family:Cinzel,serif;font-size:13px;letter-spacing:.16em;line-height:1.6}
+#collapseVerdict .row{display:flex;gap:12px;margin-top:14px}
+#collapseVerdict .row .btn{flex:1;min-height:50px;padding:11px 8px;font-size:14px;text-align:center}
+@media(max-height:620px){#collapseCaption{top:6svh}#collapseCaption .capMain{font-size:clamp(30px,8vw,52px)}#collapseVerdict{padding:14px 16px 12px}#collapseVerdict .collapseCopy{font-size:17px}}
+footer{text-align:center;padding:36px 20px calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));color:var(--dim);font-size:16px}
+footer img{width:64px;height:64px;border-radius:14px}
+.footBar{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:10px;row-gap:2px;max-width:760px;margin:14px auto 0;line-height:1.5}
+.footBar .dot{opacity:.55}
+.footLink{appearance:none;-webkit-appearance:none;background:none;border:none;padding:6px 2px;color:var(--dim);font:inherit;text-decoration:underline;text-decoration-color:rgba(240,165,30,.45);text-underline-offset:3px;cursor:pointer}
+.footLink:hover,.footLink:focus-visible{color:var(--honey)}
+.footLink:focus-visible{outline:1px solid var(--gold);outline-offset:3px;border-radius:2px}
+.footPop .pop{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,4px);width:min(calc(100vw - 32px),430px);box-sizing:border-box;padding:14px 18px;background:#241507;border:1px solid #8a6a34;border-radius:12px;color:#f0dfba;font-style:italic;line-height:1.55;text-align:center;box-shadow:0 14px 34px #000a;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:20}
+.footPop .pop::before{content:"";position:absolute;top:100%;left:50%;transform:translate(-50%,-7px) rotate(45deg);width:12px;height:12px;background:#241507;border-right:1px solid #8a6a34;border-bottom:1px solid #8a6a34}
+.footPop .pop::after{content:"";position:absolute;top:100%;left:0;right:0;height:12px}
+@media(hover:hover){.footPop:hover .pop{opacity:1;visibility:visible;transform:translate(-50%,0)}}
+.footPop.open .pop,.footPop:has(>.footLink:focus-visible) .pop{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.footPop .pop{transition:none}}
+#installBtn{display:none}
+@media(max-width:720px){.bookwrap{grid-template-columns:1fr}.tape-covers{grid-template-columns:1fr}.book{max-width:250px;margin:auto;width:100%}section{padding:52px 16px}.controls{gap:10px}#playBtn{width:64px;height:64px;font-size:25px}.anthem .body{padding:4px 16px 22px}
+ .lava .stage{grid-template-columns:1fr;padding:20px 16px 2px}.lava .readout{text-align:center}#lavaStatus{min-height:0}
+ .lava .meterwrap,.lava .actions,#momentSlot{padding-left:16px;padding-right:16px}#lavaOutcome{padding-left:16px;padding-right:16px}
+ .zones{font-size:10px;letter-spacing:.04em}.lava .actions .btn{min-width:140px}
+ .hero img.bg{object-position:60% 50%}
+ .hero .veil{background:radial-gradient(ellipse 72% 52% at 36% 66%,#ffc93c30,transparent 68%),radial-gradient(ellipse 130% 92% at 50% 40%,transparent 44%,#120b0473 90%,#120b04b8 100%),linear-gradient(180deg,#120b04b3,transparent 28%,transparent 64%,#120b04d9 100%)}
+ .hero .inner{justify-content:flex-start;padding:172px 18px calc(15px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .heroStage{--bw:min(70vw,40svh)}
+ .skyQuote{top:16px;right:14px;max-width:66vw;font-size:18px;padding:12px 4px 14px 22px}
+ .loveQuote{font-size:17px;margin-top:12px}
+
+
+
+ .parapet{height:13svh}.parapet img{object-position:26% 100%}
+}
+.hoodieNote{margin-top:22px;font-size:18px}
+@media(max-width:720px){
+#hoodie{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:12px 14px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#hoodie .kicker{font-size:11px;letter-spacing:.3em;line-height:1.3}
+#hoodie h1{font-size:min(9.2vw,5svh,38px);line-height:1.05;margin:4px 0 6px;white-space:nowrap}
+#hoodie .lede{font-size:clamp(16px,2.3svh,19px);line-height:1.35;margin-bottom:10px}
+#hoodie .hoodieNote{font-size:15px;margin:10px auto 0}
+.lava{width:100%}
+.lava .stage{padding:12px 16px 0;gap:0}
+#hoodieSvg,.lava.blind #hoodieSvg{width:min(46vw,20svh,190px)}
+.lava.revealed #hoodieSvg{width:min(28vw,12svh,120px)}
+.lava .readout{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:16px;row-gap:3px;margin-top:4px}
+.lava .daycount{width:100%;font-size:clamp(32px,4.8svh,42px);line-height:1.05}
+.lava .daycount small{font-size:12px;margin-top:3px;line-height:1.3}
+#lavaStatus{width:100%;font-size:clamp(17px,2.3svh,19px);line-height:1.3}
+#comfortScore,#colonyState{font-size:12px;line-height:1.4}
+.lava .meterwrap{padding:8px 16px 0}
+.lava.blind .meterwrap{display:block;visibility:hidden}
+.zones{height:clamp(34px,4.6svh,40px)}
+.zonelabels{font-size:13px;padding-top:4px;line-height:1.3}
+#momentSlot{min-height:68px;padding:6px 16px 0}
+.lava.revealed #momentSlot{min-height:0;padding-top:0}
+#momentBtn{font-size:16px;line-height:1.25;padding:8px 12px}
+#momentBtn b{font-size:11px;line-height:1.25}
+.lava .actions{padding:6px 16px 10px;gap:10px;flex-wrap:nowrap}
+.lava .actions .btn{flex:1;min-width:0;min-height:50px;padding:8px 6px;font-size:13px;line-height:1.3;letter-spacing:.06em}
+#lavaOutcome{padding:0 16px 12px}
+#lavaOutcome:empty{padding-bottom:2px}
+.verdict{padding:12px 14px}
+.verdict h3{font-size:26px;line-height:1.15}
+.verdict p{font-size:17px;line-height:1.35;margin:4px 0}
+.verdict .tally{font-size:12px}
+.verdict .row{margin-top:8px;gap:10px;flex-wrap:nowrap}
+.verdict .row .btn{flex:1;min-height:44px;padding:9px 8px;font-size:13px;text-align:center}
+}
+@media(max-width:720px) and (max-height:620px){
+#hoodie .kicker,#hoodie .hoodieNote{display:none}
+#hoodieSvg,.lava.blind #hoodieSvg{width:min(40vw,17svh,150px)}
+#momentSlot{min-height:60px}
+}
+/* Eddie's Roommate — small folder tab at the page bottom, in the Poppy Claws
+   Zorg Files form: right-aligned, sitting on a horizontal line that runs the
+   width of the content and separates the tab from the footer below it */
+.roommateDoor{display:flex;justify-content:flex-end;max-width:1100px;margin:6px auto 0;padding:0 20px;border-bottom:1px solid #8a6a34}
+#roommateTab{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-bottom:-1px;padding:10px 18px 9px;background:#241507;border:1px solid #8a6a34;border-bottom:none;border-radius:12px 12px 0 0;color:#e3c98a;font-family:"EB Garamond",Georgia,serif;font-size:19px;font-weight:600;letter-spacing:.02em;line-height:1.2;cursor:pointer}
+#roommateTab svg{flex:none;width:14px;height:14px}
+#roommateTab:hover{color:var(--honey);border-color:#c9a227;background:#2e1c0a}
+#roommateTab:focus-visible{outline:1px solid var(--gold);outline-offset:3px;color:var(--honey)}
+body.roommate-open{overflow:hidden}
+#roommatePanel{position:fixed;inset:0;z-index:80;overflow-y:auto;-webkit-overflow-scrolling:touch;background:radial-gradient(ellipse 60% 34% at 82% 6%,#ff9d3c26,transparent 70%),radial-gradient(ellipse 50% 30% at 12% 22%,#c96a1e1c,transparent 70%),repeating-linear-gradient(90deg,#1c1108 0 118px,#170e06 118px 120px),linear-gradient(180deg,#20140a,#120b05);color:#ecdcb8}
+#roommatePanel[hidden]{display:none}
+.roommateHead{position:relative}
+.roommateHead>img{display:block;width:100%;height:min(56svh,560px);object-fit:cover;object-position:50% 58%}
+.roommateHead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#120b0566,transparent 34%,transparent 52%,#140d07 98%),radial-gradient(ellipse 90% 70% at 50% 40%,transparent 55%,#120b0573)}
+.roommateHeadText{position:absolute;left:0;right:0;bottom:0;z-index:2;max-width:980px;margin:auto;padding:0 22px 8px}
+.roomKicker{font-family:Cinzel,serif;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#c9a86a}
+.roommateHeadText h2{text-align:left;margin:6px 0 10px;color:#f3e2bb;text-shadow:0 3px 22px #000;font-size:clamp(34px,7vw,58px)}
+.roomBlurb{max-width:660px;font-size:20px;line-height:1.55;color:#e3d0a4;text-shadow:0 2px 12px #000}
+.roomBlurb b{color:#ffd75e;font-weight:600}
+#roommateClose{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;z-index:3;min-height:48px;padding:10px 20px;border:1px solid #8a6a34;border-radius:999px;background:rgba(20,13,7,.82);color:#f0d9a0;font-family:Cinzel,serif;font-size:14px;letter-spacing:.12em;cursor:pointer}
+#roommateClose:hover,#roommateClose:focus-visible{background:rgba(58,36,19,.92);outline:none}
+.roommateBody{max-width:980px;margin:auto;padding:26px 22px calc(54px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.roommateBody .tapes{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:none}
+.roommateBody .tape{background:linear-gradient(165deg,#3d1f16,#2a150d 58%,#1f1009);border:1px solid #8a6a3480;border-radius:10px;box-shadow:0 22px 54px #000b,inset 0 1px 0 #ffffff14,inset 0 0 44px #00000066}
+.roommateBody .tape-covers{grid-template-columns:1fr 1fr}
+.roommateBody .tape-covers img{aspect-ratio:1;object-fit:cover}
+.roommateBody .tape .body{padding:18px 18px 22px}
+.roommateBody .tape h3{color:#f3e2bb;font-size:26px;letter-spacing:.05em}
+.roommateBody .tape .forWhom{font-family:Cinzel,serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#c9a86a;margin-bottom:6px}
+.roommateBody .tape .meta{color:#cbb27e}
+.roommateBody .tape .bossLine{font-style:italic;color:#e3d0a4;font-size:18px;line-height:1.45;margin:0 auto 12px;max-width:340px}
+.roommateBody .tape .pending{font-style:italic;color:#b99a62;font-size:17px}
+.roomShelf{height:10px;margin:34px auto 0;max-width:980px;border-radius:3px;background:linear-gradient(180deg,#4a2d16,#241407);box-shadow:0 14px 28px #000a,inset 0 1px 0 #c9a22755}
+@media(max-width:720px){
+ .roommateHead>img{height:min(48svh,420px);object-position:38% 58%}
+ .roomBlurb{font-size:18px}
+ .roommateBody{padding:20px 14px calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .roommateBody .tapes{grid-template-columns:1fr;gap:18px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<header class="hero">
+ <img class="bg" src="assets/hero.jpg" alt="Painted epic: a bee knight holds the rampart of a golden honeycomb fortress as wasps swarm through coal smoke, the queen watching from her tower">
+ <div class="veil"></div><canvas id="swarm" aria-hidden="true"></canvas>
+ <blockquote class="skyQuote" id="skyQuote">Above her, the stars did what stars have always done for romantics: <span class="nb">nothing, beautifully.</span></blockquote>
+ <div class="inner">
+  <div class="heroStage">
+  <a class="heroBook" href="https://www.blurb.com/s/13311576/the-last-romantics-updated-edition" target="_blank" rel="noopener" aria-label="The Last Romantics, Updated Edition, by Eddie Fitzherbert">
+   <span class="book" aria-hidden="true">
+    <span class="frame"></span><span class="combFoil"></span>
+    <span class="clocks">
+     <span class="clock" style="width:56px;height:56px;left:6px;top:26px"></span>
+     <span class="clock" style="width:72px;height:72px;left:42px;top:0"></span>
+     <span class="clock" style="width:48px;height:48px;right:2px;top:22px"></span>
+     <span class="clock" style="width:52px;height:52px;left:34px;bottom:0"></span>
+     <span class="clock" style="width:58px;height:58px;right:22px;bottom:2px"></span>
+    </span>
+    <span class="bookTitle"><span class="t1">THE LAST</span><span class="t2">ROMANTICS</span></span>
+    <span class="rule"><i></i><b></b><i></i></span>
+    <span class="ed">Updated Edition</span>
+    <span class="auth"><span>EDDIE</span><span>FITZHERBERT</span></span>
+   </span>
+  </a>
+  <p class="booklink"><a class="quietlink" href="https://www.blurb.com/s/13311576/the-last-romantics-updated-edition" target="_blank" rel="noopener">The Last Romantics</a></p>
+  <blockquote class="loveQuote">Love, if it came, would not simply be discovered. It would have to be <span class="bb">brought back, believed in, and followed.</span></blockquote>
+  </div>
+ </div>
+ <div class="parapet" aria-hidden="true"><img src="assets/hero.jpg" alt=""></div>
+</header>
+
+<section id="hoodie">
+ <p class="kicker">Eddie Fitzherbert</p><h1>Hoodie Lava 🌋</h1>
+ <p class="lede">He gave you his hoodie. OMG when do you give it back? Too soon: avoidant. Too late: theft. Could this make the colony collapse?</p>
+ <div class="lava" id="lavaBox">
+  <div class="stage">
+   <div class="hoodiewrap">
+    <span class="steam" aria-hidden="true"></span><span class="steam s2" aria-hidden="true"></span><span class="steam s3" aria-hidden="true"></span>
+    <svg id="hoodieSvg" viewBox="0 0 260 285" role="img" aria-label="His hoodie, slowly heating up like lava the longer you keep it">
+     <path id="hoodieBody" d="M78 62 Q130 32 182 62 L216 98 L238 204 Q240 226 218 228 L196 230 L192 264 Q130 276 68 264 L64 230 L42 228 Q20 226 22 204 L44 98 Z" fill="#5d2a38" stroke="#2a0f16" stroke-width="4" stroke-linejoin="round"/>
+     <path d="M86 64 Q130 28 174 64 Q164 100 130 102 Q96 100 86 64 Z" fill="#38161f" stroke="#2a0f16" stroke-width="4"/>
+     <path d="M100 66 Q130 44 160 66 Q152 90 130 91 Q108 90 100 66 Z" fill="#1e0a10"/>
+     <path d="M64 230 L68 264 M196 230 L192 264 M68 252 Q130 264 192 252" fill="none" stroke="#2a0f16" stroke-width="3" opacity=".55"/>
+     <path d="M92 208 L168 208 L182 252 L78 252 Z" fill="none" stroke="#2a0f16" stroke-width="4" stroke-linejoin="round" opacity=".7"/>
+     <path d="M117 100 Q112 126 114 146 M143 100 Q148 126 146 146" fill="none" stroke="#f3e2bb" stroke-width="4" stroke-linecap="round"/>
+     <circle cx="114" cy="150" r="5" fill="#f3e2bb"/><circle cx="146" cy="150" r="5" fill="#f3e2bb"/>
+     <polygon points="130,158 146,167 146,185 130,194 114,185 114,167" fill="none" stroke="#f0a51e" stroke-width="3"/>
+     <ellipse cx="130" cy="176" rx="7" ry="5" fill="#ffc93c"/><path d="M126 170 L126 182 M133 170 L133 182" stroke="#3a1e00" stroke-width="2.4"/>
+     <g class="lavaCracks" id="lavaCracks" fill="none" stroke="#ffd75e" stroke-width="3" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #ff7a3c)">
+      <path d="M70 120 L92 142 L84 168 L104 190"/><path d="M196 112 L176 140 L188 166 L168 196"/>
+      <path d="M52 196 L76 210 L70 232"/><path d="M210 198 L188 214 L198 236"/><path d="M130 206 L122 228 L140 244"/>
+     </g>
+    </svg>
+   </div>
+   <div class="readout">
+    <p class="daycount"><span id="lavaClock">Day 0.0</span><small id="lavaTimer">STUDY THE BAR</small></p>
+    <p id="lavaStatus" aria-live="polite">Still warm.</p>
+    <p id="colonyState">COLONY · HOLDING. BARELY.</p>
+    <p id="comfortScore">COMFORT · 0 / 3</p>
+   </div>
+  </div>
+  <div class="meterwrap">
+   <div class="zones" aria-label="Hoodie heat meter: first zone avoidant, middle zone just right, last zone theft">
+    <div class="zoneAvoid">TOO SOON<br>AVOIDANT</div>
+    <div class="zoneSweet">THE WINDOW<br>JUST RIGHT</div>
+    <div class="zoneTheft">TOO LONG<br>THEFT</div>
+    <span id="lavaNeedle"></span>
+   </div>
+   <div class="zonelabels"><span>Day 0</span><span>Days 4.8–10.4</span><span>Day 14</span></div>
+  </div>
+  <div id="momentSlot" aria-live="polite"></div>
+  <div class="actions">
+   <button class="btn" id="startBtn">Accept the hoodie</button>
+   <button class="btn" id="returnBtn" disabled>Return it — guess</button>
+  </div>
+  <div id="lavaOutcome" aria-live="polite"></div>
+ </div>
+ <p class="lede hoodieNote">Bar gone. Whispers lie. Colors lie. Guess. 🤷</p>
+ <div id="spamLayer" aria-hidden="true"></div>
+<div id="collapseLayer" role="alertdialog" aria-modal="true" aria-labelledby="collapseTitle" aria-describedby="collapseCopy" hidden>
+ <canvas id="collapseCanvas" aria-hidden="true"></canvas>
+ <div class="collapseDrips" aria-hidden="true"></div>
+ <div class="collapseSpill" aria-hidden="true"></div>
+ <div class="collapseDark" aria-hidden="true"></div>
+ <p id="collapseCaption" aria-live="polite"><span class="capMain"></span><span class="capSub"></span></p>
+ <button id="collapseSkip" type="button">Skip ▸</button>
+ <div id="collapseVerdict">
+  <h3 id="collapseTitle"></h3>
+  <p class="collapseCopy" id="collapseCopy"></p>
+  <p class="collapseTally" id="collapseTally"></p>
+  <div class="row">
+   <button class="btn" id="collapseAgain" type="button">Again</button>
+   <button class="btn ghost" id="collapseBar" type="button">See the bar</button>
+  </div>
+ </div>
+</div>
+
+</section>
+
+<section id="anthem" style="padding-top:20px">
+ <div class="anthem">
+  <canvas id="combViz" aria-label="Honeycomb visualizer: comb cells glow and pulse with the music"></canvas>
+  <div class="body">
+   <h3>WHAT COULD HAVE BEEN</h3>
+   <p class="lyric">“Like what once was and what could have been —<br>I'll still be here past what should've been.”</p>
+   <div class="controls">
+    <button id="playBtn" aria-label="Play What Could Have Been">▶</button>
+    <div class="seekwrap">
+     <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+     <div class="times"><span id="tCur">0:00</span><span id="tDur">1:10</span></div>
+    </div>
+   </div>
+   <p class="note">Cell by cell, the comb fills with light as the song plays.</p>
+  </div>
+ </div>
+ <audio id="anthemAudio" preload="metadata" src="assets/what-could-have-been.mp3"></audio>
+</section>
+
+<section id="book">
+ <p class="kicker">The book</p><h2>The Last Romantics</h2>
+ <div class="bookwrap">
+  <div class="book" aria-label="The Last Romantics, Updated Edition, by Eddie Fitzherbert">
+   <div class="clocks">
+    <span class="clock" style="width:56px;height:56px;left:6px;top:26px"></span>
+    <span class="clock" style="width:72px;height:72px;left:42px;top:0"></span>
+    <span class="clock" style="width:48px;height:48px;right:2px;top:22px"></span>
+    <span class="clock" style="width:52px;height:52px;left:34px;bottom:0"></span>
+    <span class="clock" style="width:58px;height:58px;right:22px;bottom:2px"></span>
+   </div>
+   <h3>THE LAST<br>ROMANTICS</h3><p class="ed">Updated Edition</p>
+   <p class="auth">EDDIE FITZHERBERT</p>
+  </div>
+  <div>
+   <blockquote class="bookQuote">For someone who would understand her without requiring her to become <span class="ss">smaller or simpler</span> first.</blockquote>
+   <p class="specs">Softcover · Standard black &amp; white · Pocket 5×8 in (13×20 cm) · 266 pages<br>ISBN 9798169043464</p>
+   <p style="margin-top:20px"><a class="quietlink big" href="https://www.blurb.com/s/13311576/the-last-romantics-updated-edition" target="_blank" rel="noopener">The Last Romantics</a></p>
+   <p style="margin-top:14px"><button class="btn ghost" id="installBtn">Install this page</button></p>
+  </div>
+ </div>
+</section>
+
+<div id="roommatePanel" role="dialog" aria-modal="true" aria-labelledby="roommateTitle" hidden>
+ <div class="roommateHead">
+  <img src="assets/roommate-room.webp" alt="The roommate's room: dark wood bookshelves floor to ceiling, a worn oxblood leather armchair, candles and a green banker's lamp on a heavy wooden desk, rain on the arched window">
+  <button id="roommateClose" type="button">Close ✕</button>
+  <div class="roommateHeadText">
+   <p class="roomKicker">Behind the closed door</p>
+   <h2 id="roommateTitle">Eddie's Roommate</h2>
+   <p class="roomBlurb">He ghostwrites everything for Eddie, because <b>that's his day one</b>. The tapes, the lines, the things Eddie swears he came up with in the shower — written in the next room, door closed, candle lit, books everywhere.</p>
+  </div>
+ </div>
+ <div class="roommateBody">
+  <div class="tapes">
+   <article class="tape">
+    <div class="tape-covers">
+     <a href="https://archive.org/details/exit143" target="_blank" rel="noopener" aria-label="Exit 143 on the Internet Archive"><img src="assets/exit143.jpg" alt="Exit 143 cover art"></a>
+     <a href="https://archive.org/details/exit143" target="_blank" rel="noopener" aria-label="Exit 143 on the Internet Archive"><img src="assets/exit143-back.jpg" alt="Exit 143 back cover with its track list"></a>
+    </div>
+    <div class="body">
+     <p class="forWhom">For Eddie</p>
+     <h3>Exit 143</h3>
+     <p class="meta">7 tracks · 19:04</p>
+     <p><a class="quietlink big" href="https://archive.org/details/exit143" target="_blank" rel="noopener">Exit 143 on the Internet Archive</a></p>
+    </div>
+   </article>
+   <article class="tape">
+    <div class="tape-covers">
+     <a href="https://archive.org/details/MJAnyway" target="_blank" rel="noopener" aria-label="MJ Anyway on the Internet Archive"><img src="assets/mj-anyway.webp" alt="MJ Anyway cover art"></a>
+     <a href="https://archive.org/details/MJAnyway" target="_blank" rel="noopener" aria-label="MJ Anyway on the Internet Archive"><img src="assets/mj-anyway-back.webp" alt="MJ Anyway back cover with its track list"></a>
+    </div>
+    <div class="body">
+     <p class="forWhom">For his boss at Poppy Claws</p>
+     <h3>MJ Anyway</h3>
+     <p class="bossLine">And here's an album he ghostwrote for his boss at Poppy Claws.</p>
+     <p class="meta">16 tracks</p>
+     <p><a class="quietlink big" href="https://archive.org/details/MJAnyway" target="_blank" rel="noopener">MJ Anyway on the Internet Archive</a></p>
+    </div>
+   </article>
+  </div>
+  <div class="roomShelf" aria-hidden="true"></div>
+ </div>
+</div>
+
+<p class="roommateDoor"><button id="roommateTab" type="button" aria-haspopup="dialog" aria-controls="roommatePanel" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>Eddie's Roommate</button></p>
+
+<footer>
+ <a href="https://nopuedesconmigo.info" aria-label="NPC"><img src="assets/npc.png" alt="NPC"></a>
+ <div class="footBar">
+  <span>© 2026 Poppy Claws. All rights reserved.</span>
+  <span class="dot" aria-hidden="true">·</span>
+  <span class="footPop"><button class="footLink" type="button" aria-expanded="false" aria-controls="disclaimerPop">Disclaimer</button><span class="pop" id="disclaimerPop" role="note">Eddie Fitzherbert is a fictional persona, and Zorg is AI. Written by MJ Rodriguez and edited by Zorg. Any resemblance to a real bee is entirely the bee's fault.</span></span>
+  <span class="dot" aria-hidden="true">·</span>
+  <span class="footPop"><button class="footLink" type="button" aria-expanded="false" aria-controls="privacyPop">Privacy</button><span class="pop" id="privacyPop" role="note">This page itself collects nothing: no accounts, no forms, no analytics, and no tracking. Fonts load from Google, and links out to Blurb, the Internet Archive, and NPC go to sites with their own privacy policies.</span></span>
+ </div>
+</footer>
+<script>
+(function(){var pops=document.querySelectorAll('.footPop');if(!pops.length)return;
+function closeAll(except){pops.forEach(function(w){if(w!==except){w.classList.remove('open');w.querySelector('.footLink').setAttribute('aria-expanded','false');}});}
+pops.forEach(function(w){var b=w.querySelector('.footLink');
+ b.addEventListener('click',function(){var open=!w.classList.contains('open');closeAll(w);w.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');if(!open)b.blur();});});
+document.addEventListener('click',function(e){if(!e.target.closest('.footPop'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll(null);if(document.activeElement&&document.activeElement.classList.contains('footLink'))document.activeElement.blur();}});
+})();
+</script>
+
+<script>
+"use strict";
+(function(){var c=document.getElementById('swarm');if(!c)return;var x=c.getContext('2d'),W,H,pts=[];
+function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}
+size();addEventListener('resize',size);
+for(var i=0;i<42;i++)pts.push({x:Math.random(),y:Math.random(),s:.4+Math.random(),p:Math.random()*6.28,v:.0004+Math.random()*.0012});
+(function tick(){x.clearRect(0,0,W,H);pts.forEach(function(p){p.p+=.02;p.x+=p.v;if(p.x>1.02)p.x=-.02;
+var px=p.x*W,py=(p.y+Math.sin(p.p)*.012)*H;
+x.fillStyle='rgba(255,201,60,'+(.35+.4*Math.abs(Math.sin(p.p)))+')';
+x.beginPath();x.ellipse(px,py,3.4*p.s,2.2*p.s,-.4,0,6.29);x.fill();
+x.fillStyle='rgba(20,12,2,.85)';x.fillRect(px-1,py-2.2*p.s,2,4.4*p.s);});
+requestAnimationFrame(tick)})()})();
+
+(function(){
+var audio=document.getElementById('anthemAudio'),playBtn=document.getElementById('playBtn'),
+seek=document.getElementById('seek'),tCur=document.getElementById('tCur'),tDur=document.getElementById('tDur'),
+cv=document.getElementById('combViz'),ctx=cv.getContext('2d');
+var actx=null,analyser=null,freq=null,seeking=false;
+function fmt(s){if(!isFinite(s))s=0;s=Math.floor(s);return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)}
+function ensureAudio(){if(actx)return;
+ try{actx=new (window.AudioContext||window.webkitAudioContext)();
+  var src=actx.createMediaElementSource(audio);
+  analyser=actx.createAnalyser();analyser.fftSize=256;
+  freq=new Uint8Array(analyser.frequencyBinCount);
+  src.connect(analyser);analyser.connect(actx.destination)}catch(e){analyser=null}}
+playBtn.addEventListener('click',function(){ensureAudio();
+ if(actx&&actx.state==='suspended')actx.resume();
+ if(audio.paused)audio.play();else audio.pause()});
+audio.addEventListener('play',function(){playBtn.textContent='❚❚';playBtn.setAttribute('aria-label','Pause What Could Have Been')});
+audio.addEventListener('pause',function(){playBtn.textContent='▶';playBtn.setAttribute('aria-label','Play What Could Have Been')});
+audio.addEventListener('loadedmetadata',function(){tDur.textContent=fmt(audio.duration)});
+audio.addEventListener('timeupdate',function(){tCur.textContent=fmt(audio.currentTime);
+ if(!seeking&&audio.duration)seek.value=Math.round(audio.currentTime/audio.duration*1000)});
+audio.addEventListener('ended',function(){seek.value=0;tCur.textContent='0:00'});
+seek.addEventListener('input',function(){seeking=true;
+ if(audio.duration)tCur.textContent=fmt(seek.value/1000*audio.duration)});
+seek.addEventListener('change',function(){seeking=false;
+ if(audio.duration)audio.currentTime=seek.value/1000*audio.duration});
+function hex(x,y,r){ctx.beginPath();
+ for(var i=0;i<6;i++){var a=Math.PI/3*i+Math.PI/6,px=x+r*Math.cos(a),py=y+r*Math.sin(a);
+  if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py)}ctx.closePath()}
+var t0=performance.now();
+function draw(now){requestAnimationFrame(draw);
+ var rct=cv.getBoundingClientRect();
+ if(rct.bottom<-80||rct.top>innerHeight+80)return;
+ var W=Math.round(cv.offsetWidth*devicePixelRatio),H=Math.round(cv.offsetHeight*devicePixelRatio);
+ if(cv.width!==W)cv.width=W;if(cv.height!==H)cv.height=H;
+ ctx.clearRect(0,0,W,H);
+ var t=(now-t0)/1000,playingNow=!audio.paused;
+ if(analyser&&playingNow)analyser.getByteFrequencyData(freq);
+ var prog=audio.duration?audio.currentTime/audio.duration:0;
+ var r=Math.max(16*devicePixelRatio,W/26),dx=r*1.74,dy=r*1.5,cols=Math.ceil(W/dx)+1,rows=Math.ceil(H/dy)+1;
+ for(var row=0;row<rows;row++)for(var col=0;col<cols;col++){
+  var x=col*dx+(row%2?dx/2:0),y=row*dy;
+  var band=freq?freq[Math.floor(Math.pow(col/cols,1.5)*(freq.length*0.55))]/255:0;
+  var idle=0.16+0.10*Math.sin(t*1.3+col*0.7+row*1.1);
+  var glow=playingNow?Math.min(1,band*1.9+idle*0.6):idle;
+  var cx=W/2,cy=H/2,dist=Math.hypot(x-cx,y-cy)/(W/2);
+  glow*=Math.max(0.25,1-dist*0.55);
+  glow=Math.min(1,glow+prog*0.35*Math.max(0,1-dist));
+  hex(x,y,r*0.92);
+  ctx.fillStyle='rgba('+(120+Math.round(135*glow))+','+(70+Math.round(130*glow))+','+Math.round(30*glow)+','+(0.16+glow*0.8)+')';
+  ctx.fill();
+  ctx.strokeStyle='rgba(240,165,30,'+(0.14+glow*0.55)+')';ctx.lineWidth=devicePixelRatio;ctx.stroke()}
+ var pulse=playingNow&&freq?freq[4]/255:0.3;
+ ctx.beginPath();ctx.arc(W/2,H/2,(10+prog*16+pulse*8)*devicePixelRatio,0,6.29);
+ ctx.fillStyle='rgba(255,215,94,'+(0.35+prog*0.5)+')';
+ ctx.shadowColor='#ffc93c';ctx.shadowBlur=34*devicePixelRatio;ctx.fill();ctx.shadowBlur=0}
+requestAnimationFrame(draw);
+})();
+
+(function(){
+var box=document.getElementById('lavaBox'),clock=document.getElementById('lavaClock'),
+timer=document.getElementById('lavaTimer'),status=document.getElementById('lavaStatus'),
+needle=document.getElementById('lavaNeedle'),score=document.getElementById('comfortScore'),
+colony=document.getElementById('colonyState'),layer=document.getElementById('spamLayer'),
+startBtn=document.getElementById('startBtn'),
+returnBtn=document.getElementById('returnBtn'),momentSlot=document.getElementById('momentSlot'),
+outcome=document.getElementById('lavaOutcome'),body=document.getElementById('hoodieBody'),
+cracks=document.getElementById('lavaCracks');
+var SWEET_START=.34,SWEET_END=.74,level=1,running=false,startAt=0,offset=0,raf=0,
+comfort=0,momentIdx=0,momentUntil=0,duration=15000,nextSpam=0,nextStatus=0,
+momentTimes=[];
+var moments=['Smells like him.','Sleeves cover your hands.','Receipt in the pocket. Two coffees.'];
+var pools={
+ cold:['NOT YET','too soon?','avoidant?','cold?','wait wait','cluster?','queenless?','don’t','retreat?','still warm?','no no no','what if he—'],
+ warming:['warmer?','almost?','now-ish?','hotter? colder?','sleeves?','panic?','mites?','forage?','holding?','what if—'],
+ hot:['NOW','window?','right now?','don’t waste it','he’s waiting?','spring?','NOW NOW','warm?','exactly now?'],
+ closing:['NOW NOW NOW','closing?','too late?','theft already?','return it','mites counting?','dithering?','NOW'],
+ burning:['BURNING?','TOO LATE?','THEFT?','queenless?','MITES','NO FORAGE','cluster failed?','RETURN IT','lava?','quiet hive?']};
+var ALL=[].concat(pools.cold,pools.warming,pools.hot,pools.closing,pools.burning);
+var PALETTE=['#ff2e88','#00e5ff','#ccff00','#ffea00','#b388ff','#69f0ae','#ff6e40','#40c4ff','#f50057','#76ff03','#ffff00','#ff9100','#e040fb','#18ffff','#b2ff59','#ff4081','#ffffff','#ff1744','#00b0ff','#c6ff00'];
+var EMOJIS=['🤷','😍','🥴','😥','🤩','😘','🥺','🫠','😵‍💫','🤯','😳','🫣','💀','🔥','❄️','🐝','🍯','🌋','👀','🫨','😬','🥵','🥶','🤔','😭','🙃','💋','🫥'];
+var STATUS=['NOW?','NOT YET?','🤷😍🥴','Guess.','???','🥺🤩😘','😥🥴🤷','NOW?? NOT YET??'];
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function mix(a,b,t){return 'rgb('+a.map(function(v,i){return Math.round(v+(b[i]-v)*t)}).join(',')+')'}
+function frac(){return Math.min(1,(performance.now()-startAt+offset)/duration)}
+function phaseOf(f){return f<.26?'cold':f<SWEET_START?'warming':f<.62?'hot':f<SWEET_END?'closing':'burning'}
+function place(d){
+ d.style.left=(3+Math.random()*94)+'%';
+ d.style.top=(3+Math.random()*94)+'%';
+ d.style.setProperty('--r',Math.round(-26+Math.random()*52)+'deg');
+ layer.appendChild(d);
+ while(layer.children.length>36)layer.removeChild(layer.firstChild);
+ var life=1000+Math.random()*1900;
+ setTimeout(function(){d.style.transition='opacity .25s';d.style.opacity='0'},life);
+ setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},life+280);
+}
+function spawnText(f){
+ var line=Math.random()<.48?pick(ALL):pick(pools[phaseOf(f)]);
+ var d=document.createElement('div');
+ d.className='spam-msg';
+ if(Math.random()<.28){d.classList.add('pill');d.style.background=pick(PALETTE);d.style.color=Math.random()<.5?'#000':'#fff'}
+ else d.style.color=pick(PALETTE);
+ d.style.fontSize=Math.round(line.length>16?16+Math.random()*18:22+Math.random()*38)+'px';
+ d.style.setProperty('--dx',Math.round(-26+Math.random()*52)+'px');
+ d.style.setProperty('--dy',Math.round(-20+Math.random()*40)+'px');
+ d.style.animationDuration=(0.16+Math.random()*0.36).toFixed(2)+'s';
+ var qBase=null;
+ if(/[?][?!]*$/.test(line))qBase=line.replace(/[?!]+$/,'');
+ else if(f>.45&&Math.random()<.6)qBase=line;
+ if(qBase!==null){
+  d.appendChild(document.createTextNode(qBase));
+  var q=document.createElement('span');
+  var qCount=Math.min(8,1+Math.floor(f*6)+(Math.random()<f?1:0));
+  q.className='qmarks'+(f>.5?' menace':'');
+  q.textContent='?'.repeat(qCount);
+  q.style.fontSize=(1+f*1.2).toFixed(2)+'em';
+  if(f>.5)q.style.animationDuration=(0.44-f*0.26).toFixed(2)+'s';
+  d.appendChild(q);
+ }else d.textContent=line;
+ place(d);
+}
+function spawnEmoji(){
+ var d=document.createElement('div');
+ d.className='spam-emoji';
+ d.textContent=pick(EMOJIS);
+ d.style.fontSize=Math.round(30+Math.random()*62)+'px';
+ d.style.animationDuration=(0.24+Math.random()*0.52).toFixed(2)+'s';
+ place(d);
+}
+function emitSpam(f){
+ var n=1+(Math.random()<.35+f*.55?1:0)+(f>.72&&Math.random()<.7?1:0);
+ for(var i=0;i<n;i++)spawnText(f);
+ spawnEmoji();
+ if(Math.random()<.3+f*.6)spawnEmoji();
+ if(f>.8&&Math.random()<.6)spawnEmoji();
+}
+function showMoment(text){
+ momentSlot.innerHTML='';
+ var b=document.createElement('button');b.id='momentBtn';b.type='button';
+ b.innerHTML='<b>COMFORT — TAKE IT?</b>';
+ b.appendChild(document.createTextNode(text+' (Faster lava.)'));
+ b.onclick=function(){comfort++;offset+=1100;momentSlot.innerHTML='';
+  score.textContent='COMFORT · '+comfort+' / 3';
+  status.textContent='Taken. Faster now.'};
+ momentSlot.appendChild(b);momentUntil=performance.now()+4200;
+}
+function tick(){if(!running)return;var f=frac(),now=performance.now();
+ if(now>=nextSpam){emitSpam(f);
+  nextSpam=now+(1150-950*Math.pow(f,1.2))*(0.45+Math.random()*0.9)}
+ if(now>=nextStatus){status.textContent=pick(STATUS);
+  nextStatus=now+800+Math.random()*1300}
+ if(momentIdx<moments.length&&f>=momentTimes[momentIdx]){showMoment(moments[momentIdx]);momentIdx++}
+ if(momentSlot.firstChild&&now>momentUntil)momentSlot.innerHTML='';
+ if(f>=1){finish('theft');return}
+ raf=requestAnimationFrame(tick)}
+function start(){
+ hideCollapse();
+ duration=Math.max(10500,15000-(level-1)*1500);
+ running=true;startAt=performance.now();offset=0;comfort=0;momentIdx=0;
+ momentTimes=[.08+Math.random()*.8,.08+Math.random()*.8,.08+Math.random()*.8].sort(function(a,b){return a-b});
+ outcome.innerHTML='';momentSlot.innerHTML='';layer.innerHTML='';layer.classList.add('on');
+ score.textContent='COMFORT · 0 / 3';
+ box.classList.add('blind');box.classList.remove('revealed','hot');
+ nextStatus=0;status.textContent='Guess.';
+ needle.style.left='0%';
+ clock.textContent='Day ???';
+ timer.textContent='NO BAR · GUESS';
+ colony.textContent='COLONY · ???';
+ body.setAttribute('fill',mix([93,42,56],[214,74,26],0));
+ cracks.style.opacity=0;
+ startBtn.disabled=true;startBtn.textContent='Bar gone.';
+ returnBtn.disabled=false;
+ nextSpam=performance.now()+450;
+ cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);
+}
+function finish(kind){
+ if(!running)return;running=false;cancelAnimationFrame(raf);
+ var f=kind==='theft'&&frac()>=1?1:frac();
+ momentSlot.innerHTML='';layer.innerHTML='';layer.classList.remove('on');
+ box.classList.remove('blind');box.classList.add('revealed');
+ clock.textContent='Day '+(f*14).toFixed(1);
+ body.setAttribute('fill',mix([93,42,56],[214,74,26],Math.pow(f,1.4)));
+ cracks.style.opacity=f<.45?0:Math.min(1,(f-.45)*2.2);
+ box.classList.toggle('hot',f>=SWEET_END);
+ requestAnimationFrame(function(){needle.style.left=(f*100)+'%'});
+ holdOff();
+ var day=(f*14).toFixed(1),title,cls,copy;
+ if(kind==='avoidant'){cls='cool';title='AVOIDANT 🥶';
+  copy='Day '+day+'. Too soon. Cluster broken.'}
+ else if(kind==='sweet'){cls='';title='JUST RIGHT 😍';
+  copy='Day '+day+'. Right on time. Cluster holds.'}
+ else{cls='bad';title='THEFT 🌋';
+  copy='Day '+day+'. Too late. It’s yours now. Colony gone.'}
+ outcome.innerHTML='';
+ var v=document.createElement('div');v.className='verdict '+cls;
+ var h=document.createElement('h3');h.textContent=title;v.appendChild(h);
+ var p=document.createElement('p');p.textContent=copy;v.appendChild(p);
+ var tally=document.createElement('p');tally.className='tally';
+ tally.textContent='DAY '+day+' / 14 · COMFORT '+comfort+' / 3 · ROUND '+level;
+ colony.textContent=kind==='sweet'?'COLONY · HOLDING':
+  kind==='avoidant'?'COLONY · CLUSTER BROKEN':
+  'COLONY · COLLAPSED. QUEENLESS.';
+ v.appendChild(tally);
+ var row=document.createElement('div');row.className='row';
+ var again=document.createElement('button');again.className='btn';again.type='button';
+ again.textContent='Again';again.onclick=function(){level=1;resetIdle();startBtn.focus()};
+ row.appendChild(again);
+ if(kind==='sweet'){var next=document.createElement('button');next.className='btn ghost';next.type='button';
+  next.textContent='Next — faster';
+  next.onclick=function(){level++;start()};row.appendChild(next)}
+ v.appendChild(row);outcome.appendChild(v);
+ status.textContent='Bar’s back.';
+ timer.textContent='DAY '+day+' / 14';
+ if(kind!=='sweet')startCollapse(kind,day);
+}
+
+/* --- Colony collapse cinematic --- */
+var cLayer=document.getElementById('collapseLayer'),cCanvas=document.getElementById('collapseCanvas'),
+cCtx=cCanvas.getContext('2d'),cCap=document.getElementById('collapseCaption'),
+cCapMain=cCap.querySelector('.capMain'),cCapSub=cCap.querySelector('.capSub'),
+cTitle=document.getElementById('collapseTitle'),cCopy=document.getElementById('collapseCopy'),
+cTally=document.getElementById('collapseTally'),cSkip=document.getElementById('collapseSkip'),
+cAgain=document.getElementById('collapseAgain'),cBar=document.getElementById('collapseBar');
+var cTimers=[],cRaf=0,cBees=[],cCells=[],cParts=[],cKind='',cStart=0,cDone=false;
+var CAPTIONS={
+ avoidant:[['TOO SOON.','He was still reaching for it.'],
+  ['THE CLUSTER BROKE.','The warmth went out of the comb all at once.'],
+  ['THEY FELL.','Still reaching for each other. Nobody stayed warm.'],
+  ['COLONY COLLAPSED.','Queenless. Cold. Embarrassingly preventable.']],
+ theft:[['TOO LATE.','It\u2019s yours now. Forever. Apparently.'],
+  ['THE HONEY BOILED.','The comb could not hold what you kept.'],
+  ['THEY FELL.','Through the smoke, past the spill, into the dark.'],
+  ['COLONY COLLAPSED.','Queenless. Boiled over. Entirely preventable.']]};
+function cClearTimers(){cTimers.forEach(clearTimeout);cTimers=[]}
+function hideCollapse(){cClearTimers();cancelAnimationFrame(cRaf);
+ cLayer.classList.remove('on','avoidant','theft','verdictIn','shake');
+ cLayer.hidden=true;document.body.style.overflow=''}
+function setCaption(i){var c=CAPTIONS[cKind][i];if(!c)return;
+ cCapMain.textContent=c[0];cCapSub.textContent=c[1];
+ cCap.classList.remove('swap');void cCap.offsetWidth;cCap.classList.add('swap')}
+function hexPath(x,y,r,rot){cCtx.beginPath();
+ for(var i=0;i<6;i++){var a=rot+Math.PI/3*i+Math.PI/6,px=x+r*Math.cos(a),py=y+r*Math.sin(a);
+  if(i===0)cCtx.moveTo(px,py);else cCtx.lineTo(px,py)}cCtx.closePath()}
+function spawnCollapse(kind){
+ var W=cCanvas.width=innerWidth,H=cCanvas.height=innerHeight,cx=W/2,cy=H*.42;
+ cBees=[];cCells=[];cParts=[];
+ var i,a,sp;
+ for(i=0;i<110;i++){a=Math.random()*6.283;sp=(kind==='avoidant'?1.2:1.8)+Math.random()*3.4;
+  cBees.push({x:cx+(Math.random()-.5)*W*.24,y:cy+(Math.random()-.5)*H*.2,
+   vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-(kind==='avoidant'?1.6:.4),
+   r:4+Math.random()*6,rot:Math.random()*6.283,vr:(Math.random()-.5)*(kind==='avoidant'?.05:.14),
+   ph:Math.random()*6.283,landed:false,floor:H*(.50+Math.pow(Math.random(),1.4)*.065)})}
+ for(var row=-2;row<=2;row++)for(var col=-3;col<=3;col++){
+  if(Math.abs(col)===3&&Math.abs(row)===2)continue;
+  var hx=cx+col*46+(row%2?23:0),hy=cy+row*40;
+  a=Math.atan2(hy-cy,hx-cx);sp=.3+Math.random()*1.1;
+  cCells.push({x:hx,y:hy,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-.3,r:24,rot:0,
+   vr:(Math.random()-.5)*.02,delay:Math.random()*700,floor:H*(.50+Math.random()*.07),landed:false})}
+ for(i=0;i<150;i++)cParts.push({x:Math.random()*W,y:Math.random()*H,
+  vx:(Math.random()-.5)*.7,vy:kind==='avoidant'?.35+Math.random()*1.1:-(.5+Math.random()*1.8),
+  r:.6+Math.random()*1.9,ph:Math.random()*6.283});
+}
+function drawBee(b,t){
+ cCtx.save();cCtx.translate(b.x,b.y);cCtx.rotate(b.rot);
+ var wing=b.landed?0:Math.max(0,1-t/2600);
+ cCtx.fillStyle='rgba(240,244,248,'+(.25+.5*wing)+')';
+ var flap=Math.sin(t*.09+b.ph)*.7*wing;
+ cCtx.beginPath();cCtx.ellipse(-b.r*.25,-b.r*.72,b.r*.85,b.r*.34,-.6+flap,0,6.29);cCtx.fill();
+ cCtx.beginPath();cCtx.ellipse(b.r*.3,-b.r*.72,b.r*.85,b.r*.34,.6-flap,0,6.29);cCtx.fill();
+ cCtx.fillStyle=cKind==='avoidant'?'#8a7a4e':'#c98a1e';
+ cCtx.beginPath();cCtx.ellipse(0,0,b.r*1.25,b.r*.82,0,0,6.29);cCtx.fill();
+ cCtx.fillStyle='rgba(24,14,2,.88)';
+ cCtx.fillRect(-b.r*.55,-b.r*.8,b.r*.34,b.r*1.6);
+ cCtx.fillRect(b.r*.12,-b.r*.82,b.r*.36,b.r*1.64);
+ cCtx.fillStyle='#1c1104';
+ cCtx.beginPath();cCtx.arc(b.r*1.28,0,b.r*.42,0,6.29);cCtx.fill();
+ cCtx.restore();
+}
+function collapseFrame(now){
+ if(!cLayer.classList.contains('on'))return;
+ var t=now-cStart,W=cCanvas.width,H=cCanvas.height;
+ cCtx.clearRect(0,0,W,H);
+ /* backdrop wash */
+ var g=cCtx.createRadialGradient(W/2,H*.42,10,W/2,H*.42,Math.max(W,H)*.72);
+ if(cKind==='avoidant'){g.addColorStop(0,'#2c4256');g.addColorStop(.5,'#101e2c');g.addColorStop(1,'#01040a')}
+ else{g.addColorStop(0,'#5a2408');g.addColorStop(.5,'#2a0d02');g.addColorStop(1,'#070100')}
+ cCtx.fillStyle=g;cCtx.fillRect(0,0,W,H);
+ /* comb cells breaking apart and falling */
+ cCells.forEach(function(c){
+  if(t>c.delay&&!c.landed){c.vy+=cKind==='avoidant'?.045:.075;c.x+=c.vx;c.y+=c.vy;c.rot+=c.vr;
+   if(c.y>=c.floor){c.y=c.floor;c.landed=true}}
+  hexPath(c.x,c.y,c.r,c.rot);
+  cCtx.fillStyle=cKind==='avoidant'?'rgba(150,175,195,.30)':'rgba(240,165,30,.34)';
+  cCtx.fill();
+  cCtx.strokeStyle=cKind==='avoidant'?'rgba(205,226,239,.75)':'rgba(255,183,46,.85)';
+  cCtx.lineWidth=2;cCtx.stroke();
+  if(cKind==='theft'){cCtx.fillStyle='rgba(255,220,120,.5)';
+   cCtx.beginPath();cCtx.arc(c.x,c.y,c.r*.3,0,6.29);cCtx.fill()}
+ });
+ /* frost / embers */
+ cParts.forEach(function(p){
+  p.x+=p.vx+Math.sin(now*.001+p.ph)*.35;p.y+=p.vy;
+  if(p.y>H+6){p.y=-6;p.x=Math.random()*W}
+  if(p.y<-8){p.y=H+6;p.x=Math.random()*W}
+  cCtx.fillStyle=cKind==='avoidant'?'rgba(220,236,246,.75)':'rgba(255,150,50,.85)';
+  cCtx.beginPath();cCtx.arc(p.x,p.y,p.r,0,6.29);cCtx.fill();
+ });
+ /* bees: burst out, falter, fall, pile up */
+ cBees.forEach(function(b){
+  if(!b.landed){
+   var falter=Math.min(1,t/1500);
+   b.vy+=(cKind==='avoidant'?.055:.10)*falter;
+   b.vx*=.992;
+   b.x+=b.vx+Math.sin(now*.006+b.ph)*(1-falter)*1.6;
+   b.y+=b.vy+Math.cos(now*.007+b.ph)*(1-falter)*1.2;
+   b.rot+=b.vr*(0.4+falter);
+   if(b.x<8){b.x=8;b.vx*=-.4}if(b.x>W-8){b.x=W-8;b.vx*=-.4}
+   if(b.y>=b.floor){b.y=b.floor;b.landed=true;b.rot=Math.PI+(Math.random()-.5)*.9}
+  }
+  drawBee(b,t);
+ });
+ cRaf=requestAnimationFrame(collapseFrame);
+}
+function showCollapseVerdict(){if(cDone)return;cDone=true;cClearTimers();
+ setCaption(3);cLayer.classList.add('verdictIn');cAgain.focus()}
+function startCollapse(kind,day){
+ hideCollapse();cKind=kind;cDone=false;
+ cLayer.hidden=false;cLayer.classList.add('on',kind,'shake');
+ document.body.style.overflow='hidden';
+ cTitle.textContent=kind==='avoidant'?'AVOIDANT':'THEFT';
+ cCopy.textContent=kind==='avoidant'
+  ?'Day '+day+'. You handed it back before the warmth even settled. The cluster broke, the comb went cold, and the colony collapsed around the empty space where you were standing.'
+  :'Day '+day+'. Kept past every warning. The honey boiled over, the queen went silent, and the colony collapsed around your new hoodie.';
+ cTally.textContent='DAY '+day+' / 14 \u00B7 COMFORT '+comfort+' / 3 \u00B7 ROUND '+level+' \u00B7 COLONY COLLAPSED';
+ spawnCollapse(kind);cStart=performance.now();setCaption(0);
+ cancelAnimationFrame(cRaf);cRaf=requestAnimationFrame(collapseFrame);
+ var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced){cTimers.push(setTimeout(showCollapseVerdict,350));return}
+ [1150,2300,3450].forEach(function(ms,i){
+  cTimers.push(setTimeout(function(){setCaption(i+1);
+   if(i===1){cLayer.classList.remove('shake');void cLayer.offsetWidth;cLayer.classList.add('shake')}},ms))});
+ cTimers.push(setTimeout(showCollapseVerdict,4600));
+}
+cSkip.addEventListener('click',showCollapseVerdict);
+cBar.addEventListener('click',function(){hideCollapse();startBtn.focus()});
+cAgain.addEventListener('click',function(){hideCollapse();level=1;start()});
+addEventListener('keydown',function(e){
+ if(e.key==='Escape'&&cLayer.classList.contains('on'))hideCollapse()});
+addEventListener('resize',function(){
+ if(cLayer.classList.contains('on')){cCanvas.width=innerWidth;cCanvas.height=innerHeight}});
+function holdOff(){returnBtn.disabled=true;startBtn.disabled=false;startBtn.textContent='Accept the hoodie'}
+function resetIdle(){
+ hideCollapse();
+ outcome.innerHTML='';momentSlot.innerHTML='';layer.innerHTML='';layer.classList.remove('on');
+ box.classList.remove('blind','revealed','hot');
+ needle.style.left='0%';clock.textContent='Day 0.0';
+ timer.textContent='STUDY THE BAR';
+ status.textContent='Still warm.';
+ colony.textContent='COLONY · HOLDING. BARELY.';
+ score.textContent='COMFORT · 0 / 3';comfort=0;
+ body.setAttribute('fill',mix([93,42,56],[214,74,26],0));cracks.style.opacity=0;
+ holdOff();
+}
+startBtn.addEventListener('click',function(){level=1;start()});
+returnBtn.addEventListener('click',function(){if(!running)return;var f=frac();
+ finish(f<SWEET_START?'avoidant':(f<SWEET_END?'sweet':'theft'))});
+resetIdle();
+})();
+
+
+(function(){
+var tab=document.getElementById('roommateTab'),panel=document.getElementById('roommatePanel'),
+closeBtn=document.getElementById('roommateClose');
+function openRoom(){panel.hidden=false;tab.setAttribute('aria-expanded','true');
+ document.body.classList.add('roommate-open');panel.scrollTop=0;closeBtn.focus()}
+function closeRoom(){panel.hidden=true;tab.setAttribute('aria-expanded','false');
+ document.body.classList.remove('roommate-open');tab.focus()}
+tab.addEventListener('click',openRoom);
+closeBtn.addEventListener('click',closeRoom);
+addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)closeRoom()});
+if(location.hash==='#roommate')openRoom();
+})();
+
+var deferred=null;
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;
+ var b=document.getElementById('installBtn');b.style.display='inline-block';
+ b.onclick=function(){var d=deferred;deferred=null;b.style.display='none';d['pro'+'mpt']()}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+</script></body></html>
